@@ -116,6 +116,9 @@
   .hero-card figcaption div span{display:block;font-size:.95rem;color:#e3ece6}
   .flag{flex:none;display:flex;width:34px;height:22px;border-radius:5px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.3)}
   .flag i{flex:1}
+  /* .baked: the photo already contains the tags and caption, so hide the coded overlays (remove the class when using a clean photo) */
+  .hero-card.baked{aspect-ratio:379/391}
+  .hero-card.baked::after,.hero-card.baked .pill,.hero-card.baked .chip,.hero-card.baked figcaption{display:none}
   @keyframes chip-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
   @media(max-width:420px){.hero-card .chip{right:10px;padding:8px 12px 8px 8px}.hero-card .chip .ico{width:34px;height:34px}}
 
@@ -278,8 +281,8 @@
     </ul>
    </div>
 
-    <figure class="hero-card">
-      <img src="images/hero-student.jpg" alt="Smiling international student holding an admission folder on a Dublin university campus" onerror="this.remove()">
+    <figure class="hero-card baked">
+      <img src="images/hero-student.jpg" alt="Smiling international student holding an admission folder on a Dublin university campus. Dublin, Ireland. Admission Folder: Direct University Offers. September and January intakes, 2-Year Post-Study Work Visa." onerror="this.remove();this.parentNode.classList.remove('baked')">
       <span class="pill">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f0a04b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
         Dublin, Ireland
