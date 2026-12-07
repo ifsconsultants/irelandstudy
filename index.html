@@ -104,7 +104,7 @@
   .hero-card .chip span{display:block;font-size:.85rem;color:var(--slate);line-height:1.3}
   .hero-card figcaption{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;color:#fff}
   .hero-card figcaption strong{display:block;font:800 1.2rem/1.25 var(--body)}
-  .hero-card figcaption span{display:block;font-size:.95rem;color:#e3ece6}
+  .hero-card figcaption div span{display:block;font-size:.95rem;color:#e3ece6}
   .flag{flex:none;display:flex;width:34px;height:22px;border-radius:5px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.3)}
   .flag i{flex:1}
   @keyframes chip-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
@@ -245,7 +245,7 @@
     <h1 id="hero-title">Your future, <span>shaped</span> in Ireland</h1>
     <p class="lead">World-class universities, a welcoming English-speaking culture and a gateway to Europe’s leading employers. We help you go from first question to first lecture.</p>
     <form class="finder" role="search" onsubmit="event.preventDefault();location.hash='where'">
-      <label>What do you want to study?
+      <label>Course or subject
         <input id="q" type="search" placeholder="e.g. Data Science, Nursing, MBA" autocomplete="off">
       </label>
       <label>Level
