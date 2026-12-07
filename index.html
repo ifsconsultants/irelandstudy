@@ -83,8 +83,10 @@
   /* Hero */
   .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:96px 0 0}
   .hero .wrap{position:relative;z-index:2}
-  .hero h1{font-size:clamp(2.6rem,7.5vw,5.6rem);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;max-width:12ch}
-  .hero h1 span{color:var(--green)}
+  .hero h1{font-size:clamp(2.2rem,4.7vw,4.1rem);font-weight:900;text-transform:uppercase;letter-spacing:-.015em;line-height:1.02;color:#e0682a;max-width:16ch}
+  .hero-badge{display:inline-flex;align-items:center;gap:10px;background:#06583e;color:#fff;font:800 .9rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;
+    padding:11px 20px 11px 16px;border-radius:999px;margin-bottom:20px}
+  .hero-badge .flag{width:20px;height:13px;border-radius:3px;margin:0;box-shadow:none}
   .hero .lead{color:#d6dad8;margin:20px 0 32px}
   .finder{background:#fff;color:var(--ink);border-radius:var(--radius);padding:10px;display:grid;gap:8px;max-width:880px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
   @media(min-width:768px){.finder{grid-template-columns:1.4fr 1fr auto}}
@@ -253,8 +255,8 @@
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
    <div class="hero-copy">
-    <span class="eyebrow" style="color:var(--green)">Study abroad in Ireland</span>
-    <h1 id="hero-title">Your future, <span>shaped</span> in Ireland</h1>
+    <span class="hero-badge"><span class="flag" aria-hidden="true"><i style="background:#169b62"></i><i style="background:#fff"></i><i style="background:#ff883e"></i></span>Study in Ireland</span>
+    <h1 id="hero-title">Setting standards of excellence for today’s world</h1>
     <p class="lead">World-class universities, a welcoming English-speaking culture and a gateway to Europe’s leading employers. We help you go from first question to first lecture.</p>
     <form class="finder" role="search" onsubmit="event.preventDefault();location.hash='where'">
       <label>Course or subject
