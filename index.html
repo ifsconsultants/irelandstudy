@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IrelandStudy — Study in Ireland with expert guidance</title>
+<meta name="description" content="Plan your study abroad journey to Ireland: courses, universities, visas, accommodation and life in Ireland, with free one-to-one advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#69be28; --green-dark:#4f9a17; --green-tint:#eef7e6;
+    --ink:#1e1e1e; --slate:#5b605f; --line:#e4e7e3;
+    --yellow:#f5ec5a; --teal:#0b947c; --navy:#002664;
+    --paper:#ffffff; --mist:#f6f7f5;
+    --radius:18px; --wrap:1200px;
+    --display:"Nunito", "Arial Rounded MT Bold", system-ui, sans-serif;
+    --body:"DM Sans", system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+  h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:900}
+  h3{font-size:1.25rem;font-weight:800}
+  p{margin:0 0 1em}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+  @media(min-width:768px){.wrap{padding:0 32px}}
+  .eyebrow{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.75rem}
+  .lead{font-size:1.125rem;color:var(--slate);max-width:60ch}
+  section{padding:80px 0}
+  @media(max-width:767px){section{padding:56px 0}}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:.5em;font:700 1rem/1 var(--body);padding:15px 26px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-green{background:var(--green);color:var(--ink)}
+  .btn-green:hover{background:var(--green-dark);color:#fff}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-outline{border-color:currentColor;background:transparent}
+  .link-arrow{font-weight:700;text-decoration:none;display:inline-flex;gap:.4em;align-items:center;border-bottom:2px solid var(--green);padding-bottom:2px}
+  .link-arrow:hover{color:var(--green-dark)}
+
+  /* Header */
+  .topbar{background:var(--ink);color:#cfd3d1;font-size:.85rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px}
+  .topbar a{text-decoration:none;color:#fff}
+  .topbar .hide-sm{display:none}
+  @media(min-width:768px){.topbar .hide-sm{display:inline}}
+  header.site{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;align-items:center;gap:14px;height:76px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 1.35rem var(--display)}
+  .logo b{color:var(--green)}
+  nav.main{margin-left:auto;display:none}
+  nav.main ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+  nav.main a{display:block;white-space:nowrap;padding:10px 10px;border-radius:10px;font-weight:500;text-decoration:none;font-size:.95rem}
+  nav.main a:hover{background:var(--green-tint)}
+  .header-cta{display:none;white-space:nowrap}
+  .logo svg{flex:none}
+  .icon-btn{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer}
+  .menu-toggle{margin-left:auto}
+  @media(min-width:1180px){nav.main,.header-cta{display:block}.menu-toggle{display:none}}
+  .header-cta.btn{display:none}
+  @media(min-width:1180px){.header-cta.btn{display:inline-flex}}
+  .mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+  .mobile-nav.open{display:block}
+  .mobile-nav a{display:block;padding:14px 16px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}
+  .mobile-nav .btn{margin:16px}
+
+  /* Hero */
+  .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:96px 0 0}
+  .hero .wrap{position:relative;z-index:2}
+  .hero h1{font-size:clamp(2.6rem,7.5vw,5.6rem);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;max-width:12ch}
+  .hero h1 span{color:var(--green)}
+  .hero .lead{color:#d6dad8;margin:20px 0 32px}
+  .finder{background:#fff;color:var(--ink);border-radius:var(--radius);padding:10px;display:grid;gap:8px;max-width:880px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+  @media(min-width:768px){.finder{grid-template-columns:1.4fr 1fr auto}}
+  .finder label{display:flex;flex-direction:column;padding:8px 14px;border-radius:12px;background:var(--mist);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--slate)}
+  .finder input,.finder select{border:0;background:transparent;font:500 1rem var(--body);color:var(--ink);padding:4px 0;outline:none;width:100%}
+  .finder .btn{justify-content:center}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none;font-size:.9rem}
+  .hero-tags a{display:block;padding:6px 14px;border:1px solid #4a4e4d;border-radius:999px;text-decoration:none;color:#d6dad8}
+  .hero-tags a:hover{border-color:var(--green);color:#fff}
+  .hills{position:relative;z-index:1;margin-top:56px;width:100%;height:auto}
+
+  /* Discover carousel */
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+  .carousel-nav{display:flex;gap:10px}
+  .carousel-nav button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer;display:grid;place-items:center;transition:background .15s}
+  .carousel-nav button:hover{background:var(--green);border-color:var(--green)}
+  .track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:none}
+  .track::-webkit-scrollbar{display:none}
+  @media(min-width:1080px){.track.four{grid-auto-columns:calc((100% - 72px)/4)}}
+  .track > *{scroll-snap-align:start}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+  .card:hover{box-shadow:0 16px 40px rgba(30,30,30,.1);transform:translateY(-3px)}
+  .card .art{aspect-ratio:4/3;display:grid;place-items:center}
+  .card .body{padding:24px;display:flex;flex-direction:column;flex:1}
+  .card .body p{color:var(--slate);font-size:.97rem}
+  .card .body .link-arrow{margin-top:auto;align-self:flex-start}
+
+  /* Facts band */
+  .facts{background:var(--green);color:var(--ink)}
+  .facts-grid{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .fact .big{font:900 clamp(2.2rem,4vw,3rem)/1 var(--display);margin-bottom:8px}
+  .fact p{margin:0;font-weight:500}
+
+  /* Steps */
+  .steps{counter-reset:step;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));list-style:none;padding:0;margin:0}
+  .steps li{position:relative;background:var(--mist);border-radius:var(--radius);padding:28px 24px 24px}
+  .steps li::before{counter-increment:step;content:counter(step,decimal-leading-zero);font:900 2.4rem/1 var(--display);color:var(--green);display:block;margin-bottom:14px}
+  .steps h3{font-size:1.1rem}
+  .steps p{color:var(--slate);font-size:.95rem;margin:0}
+
+  /* Where to study */
+  .split{display:grid;gap:48px;align-items:center}
+  @media(min-width:960px){.split{grid-template-columns:1fr 1.15fr}}
+  .inst-list{display:grid;gap:14px}
+  .inst{display:flex;gap:18px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;transition:border-color .15s,background .15s}
+  .inst:hover{border-color:var(--green);background:var(--green-tint)}
+  .inst .dot{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center}
+  .inst h3{font-size:1.1rem;margin-bottom:4px}
+  .inst p{margin:0;color:var(--slate);font-size:.95rem}
+  .map-card{background:var(--ink);border-radius:28px;padding:32px;color:#fff;position:relative;overflow:hidden}
+  .map-card h3{font-size:1.5rem}
+  .map-card p{color:#cfd3d1}
+  .cities{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+  .cities li{background:#2c2f2e;border-radius:999px;padding:6px 14px;font-size:.9rem}
+
+  /* Stories */
+  .stories{background:var(--mist)}
+  .story .art{aspect-ratio:16/10}
+  .story .meta{font-size:.85rem;color:var(--slate);margin-bottom:8px;display:flex;gap:10px;align-items:center}
+  .tag{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+
+  /* CTA */
+  .cta{background:var(--yellow)}
+  .cta .split{align-items:start}
+  .cta-form{background:#fff;border-radius:24px;padding:28px;display:grid;gap:14px;box-shadow:0 20px 40px rgba(30,30,30,.08)}
+  @media(min-width:600px){.cta-form .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}}
+  .cta-form .two{display:grid;gap:14px}
+  .field{display:flex;flex-direction:column;gap:6px;font-size:.85rem;font-weight:700}
+  .field input,.field select,.field textarea{font:400 1rem var(--body);padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px var(--green-tint)}
+  .checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+  .checks li{display:flex;gap:12px;align-items:center;font-weight:500}
+  .checks svg{flex:none}
+  .form-note{font-size:.8rem;color:var(--slate);margin:0}
+  .form-ok{display:none;background:var(--green-tint);border-radius:12px;padding:14px;font-weight:700}
+
+  /* Footer */
+  footer{background:var(--ink);color:#cfd3d1;padding:72px 0 32px}
+  .foot-grid{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+  footer h4{font:800 1rem var(--display);color:#fff;margin:0 0 14px}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+  footer a{text-decoration:none;font-size:.95rem}
+  footer a:hover{color:var(--green)}
+  .foot-brand p{font-size:.95rem;max-width:32ch;margin-top:14px}
+  .social{display:flex;gap:10px;margin-top:18px}
+  .social a{width:40px;height:40px;border-radius:50%;border:1px solid #3a3e3d;display:grid;place-items:center}
+  .social a:hover{border-color:var(--green)}
+  .legal{margin-top:56px;padding-top:24px;border-top:1px solid #333;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:.85rem}
+  .legal ul{display:flex;flex-wrap:wrap;gap:8px 20px}
+
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  :focus-visible{outline:3px solid var(--green);outline-offset:2px}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Free one-to-one advice for international students <span class="hide-sm">· Applications open for September intake</span></span>
+    <a href="#contact">Talk to an advisor →</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="IrelandStudy home">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#69be28"/><path d="M8 27c4-6 8-9 12-9s8 3 12 9" fill="none" stroke="#1e1e1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="12" r="3.5" fill="#1e1e1e"/></svg>
+      <span>Ireland<b>Study</b></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#why">Why Ireland</a></li>
+        <li><a href="#plan">Plan your study</a></li>
+        <li><a href="#where">Where to study</a></li>
+        <li><a href="#life">Living in Ireland</a></li>
+        <li><a href="#stories">Student stories</a></li>
+      </ul>
+    </nav>
+    <button class="icon-btn search" aria-label="Search" onclick="document.getElementById('q').focus()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <a class="btn btn-green header-cta" style="flex:none" href="#contact">Book free consultation</a>
+    <button class="icon-btn menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mnav">
+    <a href="#why">Why Ireland</a>
+    <a href="#plan">Plan your study</a>
+    <a href="#where">Where to study</a>
+    <a href="#life">Living in Ireland</a>
+    <a href="#stories">Student stories</a>
+    <a class="btn btn-green" href="#contact">Book free consultation</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--green)">Study abroad in Ireland</span>
+    <h1 id="hero-title">Your future, <span>shaped</span> in Ireland</h1>
+    <p class="lead">World-class universities, a welcoming English-speaking culture and a gateway to Europe’s leading employers. We help you go from first question to first lecture.</p>
+    <form class="finder" role="search" onsubmit="event.preventDefault();location.hash='where'">
+      <label>What do you want to study?
+        <input id="q" type="search" placeholder="e.g. Data Science, Nursing, MBA" autocomplete="off">
+      </label>
+      <label>Level
+        <select>
+          <option>Undergraduate</option>
+          <option>Postgraduate (Master’s)</option>
+          <option>PhD &amp; Research</option>
+          <option>Foundation / Pathway</option>
+          <option>English language</option>
+        </select>
+      </label>
+      <button class="btn btn-green" type="submit">Find courses
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+    <ul class="hero-tags" aria-label="Popular searches">
+      <li><a href="#">Computer Science</a></li>
+      <li><a href="#">Business &amp; Finance</a></li>
+      <li><a href="#">Pharmacy</a></li>
+      <li><a href="#">Engineering</a></li>
+      <li><a href="#">Hospitality</a></li>
+    </ul>
+  </div>
+  <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 150 C 200 60, 380 70, 560 130 S 900 210, 1100 120 S 1360 60, 1440 90 L1440 260 L0 260Z" fill="#4f9a17"/>
+    <path d="M0 200 C 240 120, 460 150, 700 190 S 1100 230, 1440 150 L1440 260 L0 260Z" fill="#69be28"/>
+    <path d="M0 236 C 300 210, 700 250, 1440 220 L1440 260 L0 260Z" fill="#ffffff"/>
+  </svg>
+</section>
+
+<!-- DISCOVER -->
+<section id="why" aria-labelledby="discover-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Start here</span>
+        <h2 id="discover-title">Discover studying in Ireland</h2>
+        <p class="lead">Everything you need to know, from choosing a course to settling into student life.</p>
+      </div>
+      <div class="carousel-nav" data-for="discover-track">
+        <button aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="track four" id="discover-track">
+      <article class="card">
+        <div class="art" style="background:#eef7e6">
+          <svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="#69be28"/><path d="M38 62l14 14 30-32" fill="none" stroke="#1e1e1e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="body">
+          <h3>Why study in Ireland</h3>
+          <p>A world-class education, strong career prospects and life-changing experiences that shape you personally and professionally.</p>
+          <a class="link-arrow" href="#">Find out more →</a>
+        </div>
+      </article>
+      <article class="card" id="plan">
+        <div class="art" style="background:#fdfbd8">
+          <svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><rect x="26" y="20" width="68" height="84" rx="10" fill="#1e1e1e"/><rect x="36" y="36" width="48" height="6" rx="3" fill="#f5ec5a"/><rect x="36" y="52" width="36" height="6" rx="3" fill="#fff"/><rect x="36" y="68" width="42" height="6" rx="3" fill="#fff"/><circle cx="86" cy="92" r="18" fill="#f5ec5a"/><path d="M78 92l6 6 10-11" fill="none" stroke="#1e1e1e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="body">
+          <h3>Plan your study abroad</h3>
+          <p>Research programmes, institutions, funding, accommodation and visa requirements, then gather the paperwork with our checklist.</p>
+          <a class="link-arrow" href="#">Find out more →</a>
+        </div>
+      </article>
+      <article class="card" id="life">
+        <div class="art" style="background:#e3f3ef">
+          <svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><path d="M20 96V58l40-30 40 30v38z" fill="#0b947c"/><rect x="50" y="68" width="20" height="28" rx="4" fill="#fff"/><circle cx="60" cy="50" r="7" fill="#f5ec5a"/></svg>
+        </div>
+        <div class="body">
+          <h3>Living in Ireland</h3>
+          <p>Famous Irish hospitality makes settling in easy. Learn what to know before, during and after you arrive.</p>
+          <a class="link-arrow" href="#">Find out more →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:#e6ebf4">
+          <svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 20 16 42l44 22 44-22z" fill="#002664"/><path d="M34 54v22c0 8 12 16 26 16s26-8 26-16V54L60 67z" fill="#002664" opacity=".75"/><path d="M98 44v28" stroke="#69be28" stroke-width="5" stroke-linecap="round"/><circle cx="98" cy="76" r="6" fill="#69be28"/></svg>
+        </div>
+        <div class="body">
+          <h3>Where can I study</h3>
+          <p>Universities, technological universities and private colleges, each with its own entry and English language requirements.</p>
+          <a class="link-arrow" href="#where">Find out more →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:#fdeee6">
+          <svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="40" width="76" height="52" rx="10" fill="#1e1e1e"/><path d="M46 40v-8a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v8" fill="none" stroke="#1e1e1e" stroke-width="6"/><rect x="22" y="58" width="76" height="8" fill="#69be28"/></svg>
+        </div>
+        <div class="body">
+          <h3>Work &amp; careers</h3>
+          <p>Part-time work during studies and post-study stay-back options to launch your career with global employers.</p>
+          <a class="link-arrow" href="#">Find out more →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FACTS -->
+<section class="facts" aria-label="Ireland at a glance">
+  <div class="wrap facts-grid">
+    <div class="fact"><div class="big">English</div><p>Speaking country at the heart of the EU</p></div>
+    <div class="fact"><div class="big">Up to 2 yrs</div><p>Post-study stay-back for eligible graduates</p></div>
+    <div class="fact"><div class="big">Global</div><p>European home of many leading tech, pharma &amp; finance firms</p></div>
+    <div class="fact"><div class="big">Safe</div><p>Friendly, welcoming and consistently ranked among the safest places to live</p></div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section aria-labelledby="steps-title">
+  <div class="wrap">
+    <span class="eyebrow">How we help</span>
+    <h2 id="steps-title">Your journey in five simple steps</h2>
+    <p class="lead" style="margin-bottom:36px">Our advisors guide you through every stage. Free, honest and personal.</p>
+    <ol class="steps">
+      <li><h3>Free consultation</h3><p>Tell us your goals, background and budget. We shortlist courses that fit.</p></li>
+      <li><h3>Choose &amp; apply</h3><p>We help with your statement of purpose, documents and applications.</p></li>
+      <li><h3>Offer &amp; funding</h3><p>Accept your offer and explore scholarships and fee payment options.</p></li>
+      <li><h3>Visa support</h3><p>Step-by-step guidance on your student visa and proof of finances.</p></li>
+      <li><h3>Arrive &amp; settle</h3><p>Accommodation, airport pick-up tips and pre-departure briefing.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- WHERE -->
+<section id="where" style="padding-top:0" aria-labelledby="where-title">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Institutions</span>
+      <h2 id="where-title">Where can I study in Ireland?</h2>
+      <p class="lead">Ireland’s higher education system offers choice for every ambition. Each institution sets its own entry requirements based on academic results and English proficiency.</p>
+      <div class="inst-list">
+        <a class="inst" href="#">
+          <span class="dot" style="background:var(--green)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1e1e1e" stroke-width="2.4"><path d="M3 10 12 5l9 5-9 5z"/><path d="M7 12v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4"/></svg></span>
+          <span><h3>Universities</h3><p>Research-led institutions offering degrees from bachelor’s to PhD.</p></span>
+        </a>
+        <a class="inst" href="#">
+          <span class="dot" style="background:var(--yellow)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1e1e1e" stroke-width="2.4"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></span>
+          <span><h3>Technological universities</h3><p>Career-focused, industry-connected programmes with hands-on learning.</p></span>
+        </a>
+        <a class="inst" href="#">
+          <span class="dot" style="background:#bfe6dd"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1e1e1e" stroke-width="2.4"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+          <span><h3>Private &amp; independent colleges</h3><p>Specialist programmes in business, law, computing and the arts.</p></span>
+        </a>
+        <a class="inst" href="#">
+          <span class="dot" style="background:#d4dcec"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1e1e1e" stroke-width="2.4"><path d="M4 19V5l8 4 8-4v14l-8 4z"/></svg></span>
+          <span><h3>Foundation &amp; English courses</h3><p>Pathway programmes to bridge into your chosen degree.</p></span>
+        </a>
+      </div>
+    </div>
+    <div class="map-card">
+      <svg viewBox="0 0 300 340" width="100%" style="max-width:340px;margin:0 auto 12px" aria-hidden="true">
+        <path d="M150 18c30 4 52 22 70 20s34 18 30 40-22 26-14 46 34 30 26 58-36 30-40 56-30 46-62 52-64-6-82-30-18-44-34-62S20 152 34 130s40-18 44-42-8-40 14-56 34-18 58-14z" fill="#69be28"/>
+        <g fill="#f5ec5a" stroke="#1e1e1e" stroke-width="3">
+          <circle cx="218" cy="150" r="9"/><circle cx="96" cy="270" r="7"/><circle cx="76" cy="160" r="7"/><circle cx="118" cy="214" r="7"/><circle cx="180" cy="250" r="7"/><circle cx="166" cy="62" r="7"/>
+        </g>
+        <g font-family="DM Sans, sans-serif" font-size="13" font-weight="700" fill="#fff">
+          <text x="232" y="155">Dublin</text><text x="40" y="292">Cork</text><text x="18" y="164">Galway</text><text x="128" y="219">Limerick</text><text x="192" y="268">Waterford</text><text x="178" y="58">Sligo</text>
+        </g>
+      </svg>
+      <h3>Study in vibrant cities</h3>
+      <p>From the tech buzz of Dublin to the creative energy of Galway and the riverside charm of Limerick, every city offers a distinct student experience.</p>
+      <ul class="cities"><li>Dublin</li><li>Cork</li><li>Galway</li><li>Limerick</li><li>Maynooth</li><li>Waterford</li><li>Athlone</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="stories" id="stories" aria-labelledby="stories-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Student voices</span>
+        <h2 id="stories-title">Real stories from students in Ireland</h2>
+        <p class="lead">Honest tips and day-to-day life from the students we’ve helped.</p>
+      </div>
+      <div class="carousel-nav" data-for="story-track">
+        <button aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="track" id="story-track" style="grid-auto-columns:minmax(290px,360px)">
+      <article class="card story">
+        <div class="art" style="background:linear-gradient(135deg,#69be28,#0b947c)"></div>
+        <div class="body"><div class="meta"><span class="tag">Advice</span>5 min read</div><h3>What I wish I knew before starting university</h3><a class="link-arrow" href="#">Read story →</a></div>
+      </article>
+      <article class="card story">
+        <div class="art" style="background:linear-gradient(135deg,#1e1e1e,#5b605f)"></div>
+        <div class="body"><div class="meta"><span class="tag">Housing</span>4 min read</div><h3>Finding student accommodation in Dublin</h3><a class="link-arrow" href="#">Read story →</a></div>
+      </article>
+      <article class="card story">
+        <div class="art" style="background:linear-gradient(135deg,#f5ec5a,#69be28)"></div>
+        <div class="body"><div class="meta"><span class="tag">Budget</span>6 min read</div><h3>A month of living costs in Limerick</h3><a class="link-arrow" href="#">Read story →</a></div>
+      </article>
+      <article class="card story">
+        <div class="art" style="background:linear-gradient(135deg,#002664,#0b947c)"></div>
+        <div class="body"><div class="meta"><span class="tag">Careers</span>5 min read</div><h3>Landing a part-time job in my first semester</h3><a class="link-arrow" href="#">Read story →</a></div>
+      </article>
+      <article class="card story">
+        <div class="art" style="background:linear-gradient(135deg,#0b947c,#f5ec5a)"></div>
+        <div class="body"><div class="meta"><span class="tag">Campus</span>3 min read</div><h3>A walking tour of campus life in Cork</h3><a class="link-arrow" href="#">Read story →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact" aria-labelledby="cta-title">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow" style="color:var(--ink)">Free consultation</span>
+      <h2 id="cta-title">Talk to an Ireland study advisor</h2>
+      <p class="lead" style="color:var(--ink)">Get a personalised shortlist of courses and a clear plan for your application, visa and arrival.</p>
+      <ul class="checks">
+        <li><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1e1e1e"/><path d="m7 12 3.5 3.5L17 9" fill="none" stroke="#f5ec5a" stroke-width="2.5" stroke-linecap="round"/></svg>Course &amp; university shortlisting</li>
+        <li><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1e1e1e"/><path d="m7 12 3.5 3.5L17 9" fill="none" stroke="#f5ec5a" stroke-width="2.5" stroke-linecap="round"/></svg>Application &amp; scholarship guidance</li>
+        <li><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1e1e1e"/><path d="m7 12 3.5 3.5L17 9" fill="none" stroke="#f5ec5a" stroke-width="2.5" stroke-linecap="round"/></svg>Student visa preparation</li>
+        <li><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1e1e1e"/><path d="m7 12 3.5 3.5L17 9" fill="none" stroke="#f5ec5a" stroke-width="2.5" stroke-linecap="round"/></svg>Pre-departure &amp; accommodation support</li>
+      </ul>
+    </div>
+    <form class="cta-form" onsubmit="event.preventDefault();this.querySelector('.form-ok').style.display='block';this.reset()">
+      <div class="two">
+        <label class="field">Full name<input required name="name" autocomplete="name"></label>
+        <label class="field">Email<input required type="email" name="email" autocomplete="email"></label>
+      </div>
+      <div class="two">
+        <label class="field">Phone / WhatsApp<input type="tel" name="phone" autocomplete="tel"></label>
+        <label class="field">Country of residence<input name="country" autocomplete="country-name"></label>
+      </div>
+      <label class="field">I’m interested in
+        <select name="level"><option>Undergraduate degree</option><option>Master’s degree</option><option>PhD / Research</option><option>Foundation / Pathway</option><option>English language course</option></select>
+      </label>
+      <label class="field">Preferred intake
+        <select name="intake"><option>September</option><option>January</option><option>Not sure yet</option></select>
+      </label>
+      <button class="btn btn-dark" type="submit" style="justify-content:center">Request my free consultation</button>
+      <p class="form-ok" role="status">Thanks! An advisor will be in touch within one working day.</p>
+      <p class="form-note">By submitting you agree to be contacted about studying in Ireland. See our privacy policy.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#" style="color:#fff">
+          <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#69be28"/><path d="M8 27c4-6 8-9 12-9s8 3 12 9" fill="none" stroke="#1e1e1e" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="12" r="3.5" fill="#1e1e1e"/></svg>
+          <span>Ireland<b>Study</b></span>
+        </a>
+        <p>Independent guidance for international students choosing Ireland.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2c-.2-1.6-1-2.6-2.6-2.8C17 5 12 5 12 5s-5 0-7.4.4C3 5.6 2.2 6.6 2 8.2 1.8 10 1.8 12 1.8 12s0 2 .2 3.8c.2 1.6 1 2.6 2.6 2.8C7 19 12 19 12 19s5 0 7.4-.4c1.6-.2 2.4-1.2 2.6-2.8.2-1.8.2-3.8.2-3.8s0-2-.2-3.8zM10 15V9l5 3z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v1.7c.6-1 1.9-2 3.8-2 3.6 0 4.2 2.4 4.2 5.4V21h-4v-6c0-1.4 0-3.2-2-3.2s-2.2 1.5-2.2 3.1V21H10z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Choose Ireland</h4><ul><li><a href="#why">Why study in Ireland</a></li><li><a href="#plan">Plan your study abroad</a></li><li><a href="#life">Living in Ireland</a></li><li><a href="#where">Where to study</a></li></ul></div>
+      <div><h4>The essentials</h4><ul><li><a href="#">English language requirements</a></li><li><a href="#">The application process</a></li><li><a href="#">Student visas</a></li><li><a href="#">Student accommodation</a></li><li><a href="#">Scholarships</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#">About us</a></li><li><a href="#stories">Student stories</a></li><li><a href="#">Blog</a></li><li><a href="#contact">Contact us</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© <span id="yr">2026</span> IrelandStudy. All rights reserved.</span>
+      <ul><li><a href="#">Privacy policy</a></li><li><a href="#">Terms &amp; conditions</a></li><li><a href="#">Cookie policy</a></li><li><a href="#">Accessibility</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const toggle = document.querySelector('.menu-toggle'), mnav = document.getElementById('mnav');
+  toggle.addEventListener('click', () => {
+    const open = mnav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mnav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }));
+  document.querySelectorAll('.carousel-nav').forEach(nav => {
+    const track = document.getElementById(nav.dataset.for);
+    const [prev, next] = nav.querySelectorAll('button');
+    const step = () => (track.firstElementChild.getBoundingClientRect().width + 24);
+    prev.addEventListener('click', () => track.scrollBy({left: -step(), behavior: 'smooth'}));
+    next.addEventListener('click', () => track.scrollBy({left: step(), behavior: 'smooth'}));
+  });
+</script>
+</body>
+</html>
